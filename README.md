@@ -1,43 +1,68 @@
-<p align="center"><img src="https://raw.githubusercontent.com/myrmoon/boombox-releases/main/logo.png" width="160" alt="BoomBox"></p>
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
 
-<h1 align="center">BoomBox</h1>
+<p align="center"><img src="assets/en/hero.png" width="100%" alt="BoomBox — MUSIC TOGETHER, AT ORIGINAL QUALITY"></p>
 
-<p align="center"><b>La musique ensemble, en même temps, entre potes.</b><br>
-Bêta publique · Windows 10 et 11</p>
+<p align="center">
+<a href="https://github.com/myrmoon/boombox-releases/releases/latest/download/BoomBox.exe"><img src="assets/en/download.png" height="44" alt="DOWNLOAD FOR WINDOWS"></a>
+</p>
 
-<p align="center"><a href="https://github.com/myrmoon/boombox-releases/releases/latest/download/BoomBox.exe"><b>⬇ Télécharger BoomBox.exe</b></a></p>
+<p align="center">
+<img src="https://img.shields.io/badge/version-1.0.12-F5821F?style=for-the-badge&labelColor=1B1E23" alt="version">
+<img src="https://img.shields.io/badge/released-dec%203%2C%202026-F5821F?style=for-the-badge&labelColor=1B1E23" alt="released">
+<img src="https://img.shields.io/github/downloads/myrmoon/boombox-releases/total?style=for-the-badge&labelColor=1B1E23&color=F5821F&label=downloads" alt="downloads">
+<img src="https://img.shields.io/badge/windows-10%20%C2%B7%2011-F5821F?style=for-the-badge&labelColor=1B1E23" alt="Windows 10 · 11">
+</p>
 
-BoomBox fait jouer la même musique, au même instant, sur les PC de tout un groupe : l'un héberge, les autres
-rejoignent avec une invitation. Chaque PC télécharge lui-même ce qu'il joue, rien ne passe par Discord et
-personne n'a à toucher à sa box.
+<p align="center">Listen to music <strong>together, in sync, at original stream quality</strong> with your Discord friends — without a voice bot squeezing everything down to 96 kbps. Each PC plays straight from the source while staying locked to the host's timeline.</p>
 
-- YouTube, YouTube Music, SoundCloud, Spotify (joué depuis YouTube Music), DI.fm, Mixcloud, Bandcamp, radios
-- File d'attente commune, vote pour passer, like / dislike / favoris, playlists du groupe, historique
-- Si l'hôte s'en va, un pote prend la suite tout seul : la musique continue
-- Bot Discord optionnel : `b!play`, `b!skip`, `b!invite`… sur votre serveur, tant que quelqu'un héberge
+<p align="center"><img src="assets/en/overview.png" width="100%" alt="OVERVIEW"></p>
 
-## Installer
+<p align="center"><img src="assets/en/01.png" width="100%" alt="BoomBox — Player, 10-band equalizer and shared queue"></p>
+<p align="center">Compact <strong>player</strong>, 10-band <strong>equalizer</strong> (7.1) and magnetic <strong>solo / group queue</strong> with Auto-DJ (DJ BBox), Discord voice auto-ducking, in-game HUD, group chat, library and Battleship mini-game.</p>
 
-1. Télécharge **BoomBox.exe** et lance-le. Rien à installer : c'est un seul fichier.
-2. Windows peut afficher « Windows a protégé votre ordinateur » (l'exe n'est pas encore signé) :
-   **Informations complémentaires → Exécuter quand même**.
-3. Au premier lancement, BoomBox télécharge ses composants (~60 Mo : lecteur mpv, yt-dlp).
+<p align="center"><img src="assets/en/on-board.png" width="100%" alt="ON BOARD"></p>
 
-Les mises à jour arrivent ensuite d'elles-mêmes : un bandeau propose la nouvelle version, signée.
+<table>
+<tr>
+<td width="50%" valign="top"><h3>Playback &amp; Audio</h3>
+<ul>
+<li><strong>YouTube, SoundCloud, Spotify, DI.fm</strong> &amp; local PC files</li>
+<li>Original stream quality — never re-compressed through Discord</li>
+<li>Tight audio sync across PCs, including pause/resume, late joins &amp; 2h30+ mixes</li>
+<li>10-band EQ, 7.1</li>
+<li><strong>Discord voice auto-ducking</strong>: gently lowers music when friends speak</li>
+</ul></td>
+<td width="50%" valign="top"><h3>Solo &amp; Group</h3>
+<ul>
+<li>Separate <strong>solo queue</strong> and <strong>group queue</strong>, one click to switch</li>
+<li><strong>Automatic host handover</strong>: if the host leaves, a friend takes over with no pause</li>
+<li><strong>DJ BBox</strong> Auto-DJ (12 styles + similar-track mixes)</li>
+<li><strong>Discord bot</strong></li>
+<li>Ephemeral session chat &amp; built-in <strong>Battleship</strong> mini-game</li>
+</ul></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Library &amp; Personal Playlists</h3>
+<ul>
+<li>Searchable history with cover art, genres, likes &amp; favourites</li>
+<li><strong>Personal playlists</strong> &amp; folders kept locally on your PC</li>
+<li>Read-only sync of public YouTube &amp; SoundCloud playlists (no login needed)</li>
+<li>Local music folders (<code>This PC</code>) &amp; group listening statistics</li>
+</ul></td>
+<td width="50%" valign="top"><h3>Lightweight &amp; Local-First</h3>
+<ul>
+<li><strong>~45–55 MB RAM</strong> while playing, ~2% CPU (software-rendered UI, no GPU bloat)</li>
+<li>Magnetic windows, classic &amp; click-through light <strong>in-game HUD</strong>, global hotkeys</li>
+<li><strong>8 languages</strong> (EN, FR, ES, DE, ZH, JA, KO, RU)</li>
+<li><strong>Ed25519-signed updates</strong>; settings, library &amp; history stay on your PC</li>
+</ul></td>
+</tr>
+</table>
 
-## Rejoindre des potes
-
-Celui qui héberge t'envoie une invitation `boombox://…` (ou tape `b!invite` sur votre Discord : le lien arrive en message privé).
-Dans BoomBox : **BIB → Réglages → Rejoindre**, colle le lien. C'est tout, BoomBox s'y reconnecte seule ensuite.
-
-## Héberger
-
-**BIB → Réglages → Session → Héberger une session**, puis envoie l'invitation affichée.
-La connexion passe par un relais : aucun port à ouvrir.
-Un relais ne sert qu'un groupe : si BoomBox te dit que le sien est déjà pris, crée le tien, gratuit, dans
-**Réglages → Relais** (un compte Cloudflare gratuit suffit, BoomBox explique les étapes).
-
-## Bêta
-
-C'est une première version publique : des choses peuvent casser. Hôte et potes doivent avoir la même version.
-Un souci ? Ouvre une *issue* sur ce dépôt en joignant `%LOCALAPPDATA%\BoomBox\boombox.log`.
+<table>
+<tr>
+<td width="33%" valign="top"><h3>Install</h3><a href="https://github.com/myrmoon/boombox-releases/releases/latest/download/BoomBox.exe"><strong>Download</strong></a> (~60 MB). Auto-update.</td>
+<td width="33%" valign="top"><h3>Join or host</h3>Paste a <code>boombox://</code> invite (or type <code>b!invite</code> on Discord) to join. To host, open your group via your own free Cloudflare relay — no router ports to open.</td>
+<td width="33%" valign="top"><h3>A problem?</h3>Open an <a href="https://github.com/myrmoon/boombox-releases/issues">issue</a> on this repository and attach <code>%LOCALAPPDATA%\BoomBox\boombox.log</code>.</td>
+</tr>
+</table>
