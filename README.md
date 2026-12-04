@@ -18,7 +18,7 @@
 <p align="center"><img src="assets/en/overview.png" width="100%" alt="OVERVIEW"></p>
 
 <p align="center"><img src="assets/en/01.png" width="100%" alt="BoomBox — Player, 10-band equalizer and shared queue"></p>
-<p align="center">Compact <strong>player</strong>, 10-band <strong>equalizer</strong> (7.1) and magnetic <strong>solo / group queue</strong> with Auto-DJ (DJ BBox), Discord voice auto-ducking, in-game HUD, group chat, library and Battleship mini-game.</p>
+<p align="center">Compact <strong>player</strong>, 10-band <strong>equalizer</strong> (7.1) and magnetic <strong>solo / group queue</strong> with Auto-DJ (DJ BBox), Discord voice auto-ducking, in-game HUD, group chat and library.</p>
 
 <p align="center"><img src="assets/en/on-board.png" width="100%" alt="ON BOARD"></p>
 
@@ -38,7 +38,7 @@
 <li><strong>Automatic host handover</strong>: if the host leaves, a friend takes over with no pause</li>
 <li><strong>DJ BBox</strong> Auto-DJ (12 styles + similar-track mixes)</li>
 <li><strong>Discord bot</strong></li>
-<li>Ephemeral session chat &amp; built-in <strong>Battleship</strong> mini-game</li>
+<li>Ephemeral session chat</li>
 </ul></td>
 </tr>
 <tr>

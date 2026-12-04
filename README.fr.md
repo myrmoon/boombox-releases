@@ -18,7 +18,7 @@
 <p align="center"><img src="assets/fr/overview.png" width="100%" alt="APERÇU"></p>
 
 <p align="center"><img src="assets/fr/01.png" width="100%" alt="BoomBox — Lecteur, égaliseur 10 bandes et file partagée"></p>
-<p align="center"><strong>Lecteur</strong> compact, <strong>égaliseur 10 bandes</strong> (7.1) et <strong>file solo / groupe</strong> magnétique avec Auto-DJ (DJ BBox), auto-ducking vocal Discord, HUD en jeu, chat, bibliothèque et Bataille Navale.</p>
+<p align="center"><strong>Lecteur</strong> compact, <strong>égaliseur 10 bandes</strong> (7.1) et <strong>file solo / groupe</strong> magnétique avec Auto-DJ (DJ BBox), auto-ducking vocal Discord, HUD en jeu, chat et bibliothèque.</p>
 
 <p align="center"><img src="assets/fr/on-board.png" width="100%" alt="À BORD"></p>
 
@@ -38,7 +38,7 @@
 <li><strong>Passation automatique</strong> : si l'hôte part, un pote prend la suite sans couper la musique</li>
 <li><strong>DJ BBox</strong> Auto-DJ (12 ambiances + sélection « Dans la lignée »)</li>
 <li><strong>Bot Discord</strong></li>
-<li>Chat de séance éphémère &amp; mini-jeu <strong>Bataille Navale</strong> intégré</li>
+<li>Chat de séance éphémère</li>
 </ul></td>
 </tr>
 <tr>
