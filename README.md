@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/version-1.0.12-F5821F?style=for-the-badge&labelColor=1B1E23" alt="version">
-<img src="https://img.shields.io/badge/released-dec%203%2C%202026-F5821F?style=for-the-badge&labelColor=1B1E23" alt="released">
+<img src="https://img.shields.io/badge/version-1.0.16-F5821F?style=for-the-badge&labelColor=1B1E23" alt="version">
+<img src="https://img.shields.io/badge/released-dec%2015%2C%202026-F5821F?style=for-the-badge&labelColor=1B1E23" alt="released">
 <img src="https://img.shields.io/github/downloads/myrmoon/boombox-releases/total?style=for-the-badge&labelColor=1B1E23&color=F5821F&label=downloads" alt="downloads">
 <img src="https://img.shields.io/badge/windows-10%20%C2%B7%2011-F5821F?style=for-the-badge&labelColor=1B1E23" alt="Windows 10 · 11">
 </p>
@@ -18,7 +18,7 @@
 <p align="center"><img src="assets/en/overview.png" width="100%" alt="OVERVIEW"></p>
 
 <p align="center"><img src="assets/en/01.png" width="100%" alt="BoomBox — Player, 10-band equalizer and shared queue"></p>
-<p align="center">Compact <strong>player</strong>, 10-band <strong>equalizer</strong> (7.1) and magnetic <strong>solo / group queue</strong> with Auto-DJ (DJ BBox), Discord voice auto-ducking, in-game HUD, group chat and library.</p>
+<p align="center">Compact <strong>player</strong>, 10-band <strong>equalizer</strong> (7.1) and magnetic <strong>solo / group queue</strong> with Auto-DJ (DJ BBox), Discord voice auto-ducking, in-game HUD &amp; chat overlay, Windows integration and library.</p>
 
 <p align="center"><img src="assets/en/on-board.png" width="100%" alt="ON BOARD"></p>
 
@@ -26,19 +26,19 @@
 <tr>
 <td width="50%" valign="top"><h3>Playback &amp; Audio</h3>
 <ul>
-<li><strong>YouTube, SoundCloud, Spotify, DI.fm</strong> &amp; local PC files</li>
+<li><strong>YouTube, SoundCloud, Spotify, DI.fm</strong> &amp; local PC files (drag-and-drop, Explorer right-click &amp; default audio player)</li>
 <li>Original stream quality — never re-compressed through Discord</li>
-<li>Tight audio sync across PCs, including pause/resume, late joins &amp; 2h30+ mixes</li>
-<li>10-band EQ, 7.1</li>
+<li>Tight audio sync across PCs, including pause/resume, late joins, 2h30+ mixes &amp; clickable inline chapters</li>
+<li>10-band EQ, native 7.1 output, -14 LUFS loudness normalisation &amp; headphone crossfeed</li>
 <li><strong>Discord voice auto-ducking</strong>: gently lowers music when friends speak</li>
 </ul></td>
 <td width="50%" valign="top"><h3>Solo &amp; Group</h3>
 <ul>
-<li>Separate <strong>solo queue</strong> and <strong>group queue</strong>, one click to switch</li>
+<li>Separate <strong>solo queue</strong> and <strong>group queue</strong>, one click to switch (Play/Pause mutes locally in a group)</li>
 <li><strong>Automatic host handover</strong>: if the host leaves, a friend takes over with no pause</li>
 <li><strong>DJ BBox</strong> Auto-DJ (12 styles + similar-track mixes)</li>
-<li><strong>Discord bot</strong></li>
-<li>Ephemeral session chat</li>
+<li><strong>Discord bot</strong> (<code>b!play</code>, <code>b!pause</code>, <code>b!invite</code>…) &amp; local search history with <code>liveset</code> filter</li>
+<li>Ephemeral session chat + click-through <strong>in-game chat overlay</strong> (4 screen corners)</li>
 </ul></td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 <td width="50%" valign="top"><h3>Lightweight &amp; Local-First</h3>
 <ul>
 <li><strong>~45–55 MB RAM</strong> while playing, ~2% CPU (software-rendered UI, no GPU bloat)</li>
-<li>Magnetic windows, classic &amp; click-through light <strong>in-game HUD</strong>, global hotkeys</li>
+<li>Magnetic multi-monitor / multi-DPI windows with one-click <strong>layout reset</strong>, classic &amp; click-through light <strong>in-game HUD</strong>, fullscreen-safe hotkeys</li>
 <li><strong>8 languages</strong> (EN, FR, ES, DE, ZH, JA, KO, RU)</li>
 <li><strong>Ed25519-signed updates</strong>; settings, library &amp; history stay on your PC</li>
 </ul></td>
