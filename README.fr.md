@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/version-1.0.16-F5821F?style=for-the-badge&labelColor=1B1E23" alt="version">
-<img src="https://img.shields.io/badge/publi%C3%A9e-15%20d%C3%A9c.%202026-F5821F?style=for-the-badge&labelColor=1B1E23" alt="publiée">
+<img src="https://img.shields.io/badge/version-1.0.18-F5821F?style=for-the-badge&labelColor=1B1E23" alt="version">
+<img src="https://img.shields.io/badge/publi%C3%A9e-23%20d%C3%A9c.%202026-F5821F?style=for-the-badge&labelColor=1B1E23" alt="publiée">
 <img src="https://img.shields.io/github/downloads/myrmoon/boombox-releases/total?style=for-the-badge&labelColor=1B1E23&color=F5821F&label=t%C3%A9l%C3%A9chargements" alt="téléchargements">
 <img src="https://img.shields.io/badge/windows-10%20%C2%B7%2011-F5821F?style=for-the-badge&labelColor=1B1E23" alt="Windows 10 · 11">
 </p>
@@ -45,8 +45,8 @@
 <td width="50%" valign="top"><h3>Bibliothèque &amp; Playlists personnelles</h3>
 <ul>
 <li>Historique filtrable avec pochettes, styles, j'aime et favoris</li>
-<li><strong>Playlists personnelles</strong> et dossiers gardés localement sur ton PC</li>
-<li>Copie lecture seule des playlists publiques YouTube &amp; SoundCloud (sans mot de passe)</li>
+<li><strong>Playlists personnelles</strong>, dossiers &amp; coffre-fort local <strong>Titres retirés</strong> (restaurer, recherche de remplacement 1 clic, recherche globale &amp; export <code>.txt</code>/<code>.json</code>)</li>
+<li>Copie lecture seule des playlists publiques YouTube &amp; SoundCloud (sans mot de passe) avec provenance <code>#N°</code>, ouverture navigateur &amp; prolongation <code>+20</code></li>
 <li>Dossiers musicaux locaux (<code>Ce PC</code>) &amp; statistiques d'écoute du groupe</li>
 </ul></td>
 <td width="50%" valign="top"><h3>Léger &amp; Local</h3>
