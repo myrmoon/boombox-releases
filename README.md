@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/version-1.0.16-F5821F?style=for-the-badge&labelColor=1B1E23" alt="version">
-<img src="https://img.shields.io/badge/released-dec%2015%2C%202026-F5821F?style=for-the-badge&labelColor=1B1E23" alt="released">
+<img src="https://img.shields.io/badge/version-1.0.18-F5821F?style=for-the-badge&labelColor=1B1E23" alt="version">
+<img src="https://img.shields.io/badge/released-dec%2023%2C%202026-F5821F?style=for-the-badge&labelColor=1B1E23" alt="released">
 <img src="https://img.shields.io/github/downloads/myrmoon/boombox-releases/total?style=for-the-badge&labelColor=1B1E23&color=F5821F&label=downloads" alt="downloads">
 <img src="https://img.shields.io/badge/windows-10%20%C2%B7%2011-F5821F?style=for-the-badge&labelColor=1B1E23" alt="Windows 10 · 11">
 </p>
@@ -45,8 +45,8 @@
 <td width="50%" valign="top"><h3>Library &amp; Personal Playlists</h3>
 <ul>
 <li>Searchable history with cover art, genres, likes &amp; favourites</li>
-<li><strong>Personal playlists</strong> &amp; folders kept locally on your PC</li>
-<li>Read-only sync of public YouTube &amp; SoundCloud playlists (no login needed)</li>
+<li><strong>Personal playlists</strong>, folders &amp; local <strong>Removed tracks vault</strong> (restore, 1-click replacement lookup, global playlist search &amp; <code>.txt</code>/<code>.json</code> vault export)</li>
+<li>Read-only sync of public YouTube &amp; SoundCloud playlists (no login) with <code>#N</code> queue provenance, browser open &amp; <code>+20</code> sequential range extend</li>
 <li>Local music folders (<code>This PC</code>) &amp; group listening statistics</li>
 </ul></td>
 <td width="50%" valign="top"><h3>Lightweight &amp; Local-First</h3>
